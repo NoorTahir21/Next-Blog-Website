@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.testimonialSection {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+}
+
+.left {
+  flex: 1;
+  max-width: 40%;
+}
+
+.left h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.left p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.right {
+  flex: 1;
+  max-width: 50%;
+}
+
+.swiper {
+  padding: 1rem;
+}
+
+blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.author strong {
+  display: block;
+  font-weight: bold;
+}
+
+.author span {
+  color: #888;
+}
